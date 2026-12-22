@@ -1,0 +1,91 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!src/main/**/build.gradle.kts
+!src/test/**/build.gradle.kts
+
+# Local configuration
+local.properties
+*.local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+*.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_metadata
+
+# Generated files
+*.generated.*
+*.generated/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Debug/Device files
+debug_devices.csv
+
+# Excel/Spreadsheet files (if not meant to be versioned)
+*.xlsx
+*.xls
+*.csv
+
+# Gradle wrapper (optional - some projects commit these)
+# gradlew
+# gradlew.bat
+# gradle/wrapper/gradle-wrapper.jar
+
+# Android (if applicable)
+*.apk
+*.ap_
+*.aab
+*.dex
+*.so
+*.o
+*.a
+*.jar
+!src/main/jniLibs/**/*.so
+
+# ProGuard
+proguard/
+
+# Coverage
+*.ec
+coverage/
+*.exec
+
+# Test reports
+test-results/
+*.xml
+
+# Kotlin Multiplatform
+.compose/
+.kotlin/
+
+# OpenSpec (if generated)
+openspec/.cache/
+
+# Backup files
+*~
+*.bak
+*.backup

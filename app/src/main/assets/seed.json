@@ -1,0 +1,4033 @@
+{
+  "catalogVersion": "smae-imss-mx-v1",
+  "groups": [
+    {
+      "id": "FRUTAS",
+      "name": "Frutas",
+      "kcal": 60.0,
+      "protein": 2.0,
+      "lipids": 0.0,
+      "carbs": 15.0
+    },
+    {
+      "id": "VERDURAS",
+      "name": "Verduras",
+      "kcal": 25.0,
+      "protein": 2.0,
+      "lipids": 0.0,
+      "carbs": 4.0
+    },
+    {
+      "id": "CEREALES",
+      "name": "Cereales",
+      "kcal": 70.0,
+      "protein": 2.0,
+      "lipids": 0.0,
+      "carbs": 15.0
+    },
+    {
+      "id": "PROTEINAS",
+      "name": "Producto de origen animal",
+      "kcal": 75.0,
+      "protein": 7.0,
+      "lipids": 5.0,
+      "carbs": 0.0
+    },
+    {
+      "id": "LACTEOS",
+      "name": "Lácteos",
+      "kcal": 150.0,
+      "protein": 9.0,
+      "lipids": 8.0,
+      "carbs": 12.0
+    },
+    {
+      "id": "LEGUMINOSAS",
+      "name": "Leguminosas",
+      "kcal": 120.0,
+      "protein": 8.0,
+      "lipids": 1.0,
+      "carbs": 20.0
+    },
+    {
+      "id": "ACEITES",
+      "name": "Grasas con proteína",
+      "kcal": 70.0,
+      "protein": 3.0,
+      "lipids": 5.0,
+      "carbs": 3.0
+    },
+    {
+      "id": "ACEITES_Y_GRASA",
+      "name": "Grasas",
+      "kcal": 45.0,
+      "protein": 0.0,
+      "lipids": 5.0,
+      "carbs": 0.0
+    },
+    {
+      "id": "AZUCARES",
+      "name": "Azúcares",
+      "kcal": 40.0,
+      "protein": 0.0,
+      "lipids": 0.0,
+      "carbs": 10.0
+    }
+  ],
+  "items": [
+    {
+      "id": "FRUTAS:blueberries",
+      "groupId": "FRUTAS",
+      "name": "blueberries",
+      "portionAmount": 0.75,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:cereza",
+      "groupId": "FRUTAS",
+      "name": "cereza",
+      "portionAmount": 20.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:chabacano",
+      "groupId": "FRUTAS",
+      "name": "chabacano",
+      "portionAmount": 4.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:ciruela pasa",
+      "groupId": "FRUTAS",
+      "name": "ciruela pasa",
+      "portionAmount": 7.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:dátil seco",
+      "groupId": "FRUTAS",
+      "name": "dátil seco",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:durazno",
+      "groupId": "FRUTAS",
+      "name": "durazno",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:frambuesa",
+      "groupId": "FRUTAS",
+      "name": "frambuesa",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:fresa",
+      "groupId": "FRUTAS",
+      "name": "fresa",
+      "portionAmount": 17.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:fresa congelada",
+      "groupId": "FRUTAS",
+      "name": "fresa congelada",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:granada",
+      "groupId": "FRUTAS",
+      "name": "granada",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:guanábana",
+      "groupId": "FRUTAS",
+      "name": "guanábana",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:guayaba",
+      "groupId": "FRUTAS",
+      "name": "guayaba",
+      "portionAmount": 3.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:jugo de naranga",
+      "groupId": "FRUTAS",
+      "name": "jugo de naranga",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:jugo de toronja",
+      "groupId": "FRUTAS",
+      "name": "jugo de toronja",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:kiwi",
+      "groupId": "FRUTAS",
+      "name": "kiwi",
+      "portionAmount": 1.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:lichi",
+      "groupId": "FRUTAS",
+      "name": "lichi",
+      "portionAmount": 12.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:lima",
+      "groupId": "FRUTAS",
+      "name": "lima",
+      "portionAmount": 3.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:mamey",
+      "groupId": "FRUTAS",
+      "name": "mamey",
+      "portionAmount": 0.333,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:mandarina",
+      "groupId": "FRUTAS",
+      "name": "mandarina",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:mango manilo",
+      "groupId": "FRUTAS",
+      "name": "mango manilo",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:mango petacón",
+      "groupId": "FRUTAS",
+      "name": "mango petacón",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:manzana",
+      "groupId": "FRUTAS",
+      "name": "manzana",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:melón",
+      "groupId": "FRUTAS",
+      "name": "melón",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:naranja",
+      "groupId": "FRUTAS",
+      "name": "naranja",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:papaya",
+      "groupId": "FRUTAS",
+      "name": "papaya",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:pasas",
+      "groupId": "FRUTAS",
+      "name": "pasas",
+      "portionAmount": 10.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:pera",
+      "groupId": "FRUTAS",
+      "name": "pera",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:piña",
+      "groupId": "FRUTAS",
+      "name": "piña",
+      "portionAmount": 1.0,
+      "unit": "rebanada",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:plátano",
+      "groupId": "FRUTAS",
+      "name": "plátano",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:plátano dominico",
+      "groupId": "FRUTAS",
+      "name": "plátano dominico",
+      "portionAmount": 3.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:sandía",
+      "groupId": "FRUTAS",
+      "name": "sandía",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:toronja",
+      "groupId": "FRUTAS",
+      "name": "toronja",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:tuna",
+      "groupId": "FRUTAS",
+      "name": "tuna",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:tejocote",
+      "groupId": "FRUTAS",
+      "name": "tejocote",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:uva",
+      "groupId": "FRUTAS",
+      "name": "uva",
+      "portionAmount": 18.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:zapote",
+      "groupId": "FRUTAS",
+      "name": "zapote",
+      "portionAmount": 0.25,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "FRUTAS:frutos rojos",
+      "groupId": "FRUTAS",
+      "name": "frutos rojos",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:acelgas crudas",
+      "groupId": "VERDURAS",
+      "name": "acelgas crudas",
+      "portionAmount": 2.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:acelgas cocidas",
+      "groupId": "VERDURAS",
+      "name": "acelgas cocidas",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:apio crudo",
+      "groupId": "VERDURAS",
+      "name": "apio crudo",
+      "portionAmount": 1.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:apio cocido",
+      "groupId": "VERDURAS",
+      "name": "apio cocido",
+      "portionAmount": 0.75,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:betabel",
+      "groupId": "VERDURAS",
+      "name": "betabel",
+      "portionAmount": 0.25,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:brócoli crudo",
+      "groupId": "VERDURAS",
+      "name": "brócoli crudo",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:brócoli cocido",
+      "groupId": "VERDURAS",
+      "name": "brócoli cocido",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:calabaza cruda",
+      "groupId": "VERDURAS",
+      "name": "calabaza cruda",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:calabaza cocida",
+      "groupId": "VERDURAS",
+      "name": "calabaza cocida",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:cebolla",
+      "groupId": "VERDURAS",
+      "name": "cebolla",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:champiñones crudos",
+      "groupId": "VERDURAS",
+      "name": "champiñones crudos",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:champiñones cocidos",
+      "groupId": "VERDURAS",
+      "name": "champiñones cocidos",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:chayote crudo",
+      "groupId": "VERDURAS",
+      "name": "chayote crudo",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:chayote cocido",
+      "groupId": "VERDURAS",
+      "name": "chayote cocido",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:chícharlo cocido",
+      "groupId": "VERDURAS",
+      "name": "chícharlo cocido",
+      "portionAmount": 0.25,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:chícharo crudo",
+      "groupId": "VERDURAS",
+      "name": "chícharo crudo",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:chile poblano",
+      "groupId": "VERDURAS",
+      "name": "chile poblano",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:col cruda",
+      "groupId": "VERDURAS",
+      "name": "col cruda",
+      "portionAmount": 2.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:col cocida",
+      "groupId": "VERDURAS",
+      "name": "col cocida",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:col de bruselas",
+      "groupId": "VERDURAS",
+      "name": "col de bruselas",
+      "portionAmount": 3.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:coliflor cruda",
+      "groupId": "VERDURAS",
+      "name": "coliflor cruda",
+      "portionAmount": 2.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:coliflor cocida",
+      "groupId": "VERDURAS",
+      "name": "coliflor cocida",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:ejotes",
+      "groupId": "VERDURAS",
+      "name": "ejotes",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:elote cambray",
+      "groupId": "VERDURAS",
+      "name": "elote cambray",
+      "portionAmount": 8.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:espárragos",
+      "groupId": "VERDURAS",
+      "name": "espárragos",
+      "portionAmount": 6.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:espinacas crudas",
+      "groupId": "VERDURAS",
+      "name": "espinacas crudas",
+      "portionAmount": 2.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:espinacas cocidas",
+      "groupId": "VERDURAS",
+      "name": "espinacas cocidas",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:flor de calabaza cruda",
+      "groupId": "VERDURAS",
+      "name": "flor de calabaza cruda",
+      "portionAmount": 4.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:flor de calabaza cocida",
+      "groupId": "VERDURAS",
+      "name": "flor de calabaza cocida",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:germen de alfalfa",
+      "groupId": "VERDURAS",
+      "name": "germen de alfalfa",
+      "portionAmount": 3.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:hongos portobello",
+      "groupId": "VERDURAS",
+      "name": "hongos portobello",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:jícama",
+      "groupId": "VERDURAS",
+      "name": "jícama",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:jitomate bolo",
+      "groupId": "VERDURAS",
+      "name": "jitomate bolo",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:jugo de verduras",
+      "groupId": "VERDURAS",
+      "name": "jugo de verduras",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:jugo de zanahoria",
+      "groupId": "VERDURAS",
+      "name": "jugo de zanahoria",
+      "portionAmount": 0.25,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:lechuga",
+      "groupId": "VERDURAS",
+      "name": "lechuga",
+      "portionAmount": 3.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:verduras congeladas",
+      "groupId": "VERDURAS",
+      "name": "verduras congeladas",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:nopal crudo",
+      "groupId": "VERDURAS",
+      "name": "nopal crudo",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:nopal cocido",
+      "groupId": "VERDURAS",
+      "name": "nopal cocido",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:pepino con cáscara",
+      "groupId": "VERDURAS",
+      "name": "pepino con cáscara",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:pimiento crudo",
+      "groupId": "VERDURAS",
+      "name": "pimiento crudo",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:pimiento cocido",
+      "groupId": "VERDURAS",
+      "name": "pimiento cocido",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:tomates",
+      "groupId": "VERDURAS",
+      "name": "tomates",
+      "portionAmount": 5.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:verdolagas crudas",
+      "groupId": "VERDURAS",
+      "name": "verdolagas crudas",
+      "portionAmount": 2.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:verdolagas cocidas",
+      "groupId": "VERDURAS",
+      "name": "verdolagas cocidas",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:zanahoria",
+      "groupId": "VERDURAS",
+      "name": "zanahoria",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "VERDURAS:zanahoria baby",
+      "groupId": "VERDURAS",
+      "name": "zanahoria baby",
+      "portionAmount": 5.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:arroz",
+      "groupId": "CEREALES",
+      "name": "arroz",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:avena",
+      "groupId": "CEREALES",
+      "name": "avena",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:baggette",
+      "groupId": "CEREALES",
+      "name": "baggette",
+      "portionAmount": 0.333,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:barrita de avena",
+      "groupId": "CEREALES",
+      "name": "barrita de avena",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:bolillo",
+      "groupId": "CEREALES",
+      "name": "bolillo",
+      "portionAmount": 0.333,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:camote",
+      "groupId": "CEREALES",
+      "name": "camote",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:cereal",
+      "groupId": "CEREALES",
+      "name": "cereal",
+      "portionAmount": 0.75,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:crepas",
+      "groupId": "CEREALES",
+      "name": "crepas",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:elote amarillo",
+      "groupId": "CEREALES",
+      "name": "elote amarillo",
+      "portionAmount": 1.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:espaguetti",
+      "groupId": "CEREALES",
+      "name": "espaguetti",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:fideo",
+      "groupId": "CEREALES",
+      "name": "fideo",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:galleta de animalito",
+      "groupId": "CEREALES",
+      "name": "galleta de animalito",
+      "portionAmount": 6.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:galleta maría",
+      "groupId": "CEREALES",
+      "name": "galleta maría",
+      "portionAmount": 5.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:galleta dulce",
+      "groupId": "CEREALES",
+      "name": "galleta dulce",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:galleta salada",
+      "groupId": "CEREALES",
+      "name": "galleta salada",
+      "portionAmount": 4.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:granola",
+      "groupId": "CEREALES",
+      "name": "granola",
+      "portionAmount": 3.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "CEREALES:hot-cake",
+      "groupId": "CEREALES",
+      "name": "hot-cake",
+      "portionAmount": 0.75,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:maíz pozolero",
+      "groupId": "CEREALES",
+      "name": "maíz pozolero",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:palomitas naturales",
+      "groupId": "CEREALES",
+      "name": "palomitas naturales",
+      "portionAmount": 2.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:pan integral",
+      "groupId": "CEREALES",
+      "name": "pan integral",
+      "portionAmount": 1.0,
+      "unit": "rebanada",
+      "active": true
+    },
+    {
+      "id": "CEREALES:pan tostado",
+      "groupId": "CEREALES",
+      "name": "pan tostado",
+      "portionAmount": 1.0,
+      "unit": "rebanada",
+      "active": true
+    },
+    {
+      "id": "CEREALES:papa cocida",
+      "groupId": "CEREALES",
+      "name": "papa cocida",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:pasta cocida",
+      "groupId": "CEREALES",
+      "name": "pasta cocida",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:quinoa",
+      "groupId": "CEREALES",
+      "name": "quinoa",
+      "portionAmount": 20.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "CEREALES:salvado de trigo",
+      "groupId": "CEREALES",
+      "name": "salvado de trigo",
+      "portionAmount": 8.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "CEREALES:tapioca",
+      "groupId": "CEREALES",
+      "name": "tapioca",
+      "portionAmount": 2.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "CEREALES:tortilla de maíz",
+      "groupId": "CEREALES",
+      "name": "tortilla de maíz",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:tortilla de nopal",
+      "groupId": "CEREALES",
+      "name": "tortilla de nopal",
+      "portionAmount": 3.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:tostada horneada",
+      "groupId": "CEREALES",
+      "name": "tostada horneada",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "CEREALES:trigo entero",
+      "groupId": "CEREALES",
+      "name": "trigo entero",
+      "portionAmount": 2.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "CEREALES:amaranto",
+      "groupId": "CEREALES",
+      "name": "amaranto",
+      "portionAmount": 4.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:atún",
+      "groupId": "PROTEINAS",
+      "name": "atún",
+      "portionAmount": 0.333,
+      "unit": "lata",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:bistec",
+      "groupId": "PROTEINAS",
+      "name": "bistec",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:camarón",
+      "groupId": "PROTEINAS",
+      "name": "camarón",
+      "portionAmount": 5.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:cecina",
+      "groupId": "PROTEINAS",
+      "name": "cecina",
+      "portionAmount": 25.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:chuleta ahumada",
+      "groupId": "PROTEINAS",
+      "name": "chuleta ahumada",
+      "portionAmount": 0.5,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:clara de huevo",
+      "groupId": "PROTEINAS",
+      "name": "clara de huevo",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:filete de pescado",
+      "groupId": "PROTEINAS",
+      "name": "filete de pescado",
+      "portionAmount": 40.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:filete de res",
+      "groupId": "PROTEINAS",
+      "name": "filete de res",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:milanesa de pollo",
+      "groupId": "PROTEINAS",
+      "name": "milanesa de pollo",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:milanesa de res",
+      "groupId": "PROTEINAS",
+      "name": "milanesa de res",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:queso cottage",
+      "groupId": "PROTEINAS",
+      "name": "queso cottage",
+      "portionAmount": 3.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:agujas de res",
+      "groupId": "PROTEINAS",
+      "name": "agujas de res",
+      "portionAmount": 35.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:arrachera",
+      "groupId": "PROTEINAS",
+      "name": "arrachera",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:carne de cerdo",
+      "groupId": "PROTEINAS",
+      "name": "carne de cerdo",
+      "portionAmount": 40.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:carne de res",
+      "groupId": "PROTEINAS",
+      "name": "carne de res",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:hígado",
+      "groupId": "PROTEINAS",
+      "name": "hígado",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:jamón",
+      "groupId": "PROTEINAS",
+      "name": "jamón",
+      "portionAmount": 2.0,
+      "unit": "rebanada",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:molida de res",
+      "groupId": "PROTEINAS",
+      "name": "molida de res",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:queso fresco",
+      "groupId": "PROTEINAS",
+      "name": "queso fresco",
+      "portionAmount": 40.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:queso oaxaca",
+      "groupId": "PROTEINAS",
+      "name": "queso oaxaca",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:queso panela",
+      "groupId": "PROTEINAS",
+      "name": "queso panela",
+      "portionAmount": 40.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:huevo",
+      "groupId": "PROTEINAS",
+      "name": "huevo",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:pierna de pollo",
+      "groupId": "PROTEINAS",
+      "name": "pierna de pollo",
+      "portionAmount": 0.2,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:costilla de res",
+      "groupId": "PROTEINAS",
+      "name": "costilla de res",
+      "portionAmount": 40.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:espinazo",
+      "groupId": "PROTEINAS",
+      "name": "espinazo",
+      "portionAmount": 45.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:salchicha",
+      "groupId": "PROTEINAS",
+      "name": "salchicha",
+      "portionAmount": 0.75,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:queso amarillo",
+      "groupId": "PROTEINAS",
+      "name": "queso amarillo",
+      "portionAmount": 2.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:medallón de atún",
+      "groupId": "PROTEINAS",
+      "name": "medallón de atún",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "PROTEINAS:medallón de salmón",
+      "groupId": "PROTEINAS",
+      "name": "medallón de salmón",
+      "portionAmount": 30.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "LACTEOS:leche lala light",
+      "groupId": "LACTEOS",
+      "name": "leche lala light",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LACTEOS:vitalinea bebible",
+      "groupId": "LACTEOS",
+      "name": "vitalinea bebible",
+      "portionAmount": 1.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "LACTEOS:leche entera",
+      "groupId": "LACTEOS",
+      "name": "leche entera",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LACTEOS:jocoque",
+      "groupId": "LACTEOS",
+      "name": "jocoque",
+      "portionAmount": 5.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "LACTEOS:yogurth natural",
+      "groupId": "LACTEOS",
+      "name": "yogurth natural",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LACTEOS:leche evaporada",
+      "groupId": "LACTEOS",
+      "name": "leche evaporada",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LEGUMINOSAS:frijol",
+      "groupId": "LEGUMINOSAS",
+      "name": "frijol",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LEGUMINOSAS:garbanzo",
+      "groupId": "LEGUMINOSAS",
+      "name": "garbanzo",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LEGUMINOSAS:habas",
+      "groupId": "LEGUMINOSAS",
+      "name": "habas",
+      "portionAmount": 0.5,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "LEGUMINOSAS:soya",
+      "groupId": "LEGUMINOSAS",
+      "name": "soya",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "ACEITES:almendras",
+      "groupId": "ACEITES",
+      "name": "almendras",
+      "portionAmount": 10.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "ACEITES:cacahuates",
+      "groupId": "ACEITES",
+      "name": "cacahuates",
+      "portionAmount": 15.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "ACEITES:nuez",
+      "groupId": "ACEITES",
+      "name": "nuez",
+      "portionAmount": 3.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "ACEITES:pepitas",
+      "groupId": "ACEITES",
+      "name": "pepitas",
+      "portionAmount": 2.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES:pistaches",
+      "groupId": "ACEITES",
+      "name": "pistaches",
+      "portionAmount": 18.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "ACEITES:leche de almendras",
+      "groupId": "ACEITES",
+      "name": "leche de almendras",
+      "portionAmount": 1.0,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:aceite",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "aceite",
+      "portionAmount": 1.0,
+      "unit": "cucharadita",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:aceitunas negras",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "aceitunas negras",
+      "portionAmount": 6.0,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:aderezo",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "aderezo",
+      "portionAmount": 3.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:aderezo blue cheese",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "aderezo blue cheese",
+      "portionAmount": 0.5,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:aguacate",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "aguacate",
+      "portionAmount": 0.3,
+      "unit": "pieza",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:coco",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "coco",
+      "portionAmount": 8.0,
+      "unit": "grs",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:crema",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "crema",
+      "portionAmount": 1.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:crema light",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "crema light",
+      "portionAmount": 5.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:dip",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "dip",
+      "portionAmount": 2.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:mantequilla",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "mantequilla",
+      "portionAmount": 1.5,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:mayonesa",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "mayonesa",
+      "portionAmount": 1.0,
+      "unit": "cucharadita",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:media crema",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "media crema",
+      "portionAmount": 2.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:queso crema",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "queso crema",
+      "portionAmount": 1.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:queso philadelphia",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "queso philadelphia",
+      "portionAmount": 1.0,
+      "unit": "cucharada",
+      "active": true
+    },
+    {
+      "id": "ACEITES_Y_GRASA:tocino",
+      "groupId": "ACEITES_Y_GRASA",
+      "name": "tocino",
+      "portionAmount": 1.0,
+      "unit": "rebanada",
+      "active": true
+    },
+    {
+      "id": "AZUCARES:gelatina",
+      "groupId": "AZUCARES",
+      "name": "gelatina",
+      "portionAmount": 0.333,
+      "unit": "taza",
+      "active": true
+    },
+    {
+      "id": "AZUCARES:miel de abeja",
+      "groupId": "AZUCARES",
+      "name": "miel de abeja",
+      "portionAmount": 2.0,
+      "unit": "cucharadita",
+      "active": true
+    },
+    {
+      "id": "AZUCARES:leche condensada",
+      "groupId": "AZUCARES",
+      "name": "leche condensada",
+      "portionAmount": 2.0,
+      "unit": "cucharadita",
+      "active": true
+    },
+    {
+      "id": "AZUCARES:panditas",
+      "groupId": "AZUCARES",
+      "name": "panditas",
+      "portionAmount": 0.333,
+      "unit": "bolsa",
+      "active": true
+    }
+  ],
+  "plan": [
+    {
+      "id": 1,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:fresa congelada",
+      "portions": 1.0
+    },
+    {
+      "id": 2,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 3,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:avena",
+      "portions": 0.5
+    },
+    {
+      "id": 4,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 5,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 6,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 7,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:almendras",
+      "portions": 1.0
+    },
+    {
+      "id": 8,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 9,
+      "dayIndex": 1,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 10,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 11,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 2.0
+    },
+    {
+      "id": 12,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tostada horneada",
+      "portions": 2.0
+    },
+    {
+      "id": 13,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:huevo",
+      "portions": 2.0
+    },
+    {
+      "id": 14,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 15,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 16,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 17,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 18,
+      "dayIndex": 1,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 19,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 20,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:pepino con cáscara",
+      "portions": 2.0
+    },
+    {
+      "id": 21,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tostada horneada",
+      "portions": 1.5
+    },
+    {
+      "id": 22,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:milanesa de pollo",
+      "portions": 4.0
+    },
+    {
+      "id": 23,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 24,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 2.0
+    },
+    {
+      "id": 25,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 26,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 27,
+      "dayIndex": 1,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 28,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:naranja",
+      "portions": 2.0
+    },
+    {
+      "id": 29,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 30,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 31,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 32,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": "LACTEOS:yogurth natural",
+      "portions": 1.0
+    },
+    {
+      "id": 33,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 34,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:nuez",
+      "portions": 1.0
+    },
+    {
+      "id": 35,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 36,
+      "dayIndex": 1,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 37,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 38,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 1.0
+    },
+    {
+      "id": 39,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tortilla de maíz",
+      "portions": 3.0
+    },
+    {
+      "id": 40,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:queso panela",
+      "portions": 2.0
+    },
+    {
+      "id": 41,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 42,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 43,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 44,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 45,
+      "dayIndex": 1,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 46,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:manzana",
+      "portions": 1.0
+    },
+    {
+      "id": 47,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 48,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:amaranto",
+      "portions": 0.5
+    },
+    {
+      "id": 49,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 50,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 51,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 52,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:almendras",
+      "portions": 1.0
+    },
+    {
+      "id": 53,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 54,
+      "dayIndex": 2,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 55,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 56,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:pepino con cáscara",
+      "portions": 2.0
+    },
+    {
+      "id": 57,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tortilla de maíz",
+      "portions": 2.0
+    },
+    {
+      "id": 58,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:huevo",
+      "portions": 2.0
+    },
+    {
+      "id": 59,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 60,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 61,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 62,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:queso crema",
+      "portions": 1.0
+    },
+    {
+      "id": 63,
+      "dayIndex": 2,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 64,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 65,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:calabaza cocida",
+      "portions": 2.0
+    },
+    {
+      "id": 66,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tortilla de maíz",
+      "portions": 1.5
+    },
+    {
+      "id": 67,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:milanesa de pollo",
+      "portions": 4.0
+    },
+    {
+      "id": 68,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 69,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 2.0
+    },
+    {
+      "id": 70,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 71,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 72,
+      "dayIndex": 2,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 73,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:piña",
+      "portions": 2.0
+    },
+    {
+      "id": 74,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 75,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 76,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 77,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 78,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 79,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:cacahuates",
+      "portions": 1.0
+    },
+    {
+      "id": 80,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 81,
+      "dayIndex": 2,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 82,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 83,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 1.0
+    },
+    {
+      "id": 84,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:pan integral",
+      "portions": 3.0
+    },
+    {
+      "id": 85,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:carne de res",
+      "portions": 2.0
+    },
+    {
+      "id": 86,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 87,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 88,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 89,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 90,
+      "dayIndex": 2,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 91,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:fresa congelada",
+      "portions": 1.0
+    },
+    {
+      "id": 92,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 93,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:amaranto",
+      "portions": 0.5
+    },
+    {
+      "id": 94,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 95,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 96,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 97,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:leche de almendras",
+      "portions": 1.0
+    },
+    {
+      "id": 98,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 99,
+      "dayIndex": 3,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 100,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 101,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 2.0
+    },
+    {
+      "id": 102,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:galleta salada",
+      "portions": 2.0
+    },
+    {
+      "id": 103,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:jamón",
+      "portions": 2.0
+    },
+    {
+      "id": 104,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 105,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 106,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 107,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 108,
+      "dayIndex": 3,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 109,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 110,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 2.0
+    },
+    {
+      "id": 111,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tortilla de maíz",
+      "portions": 1.5
+    },
+    {
+      "id": 112,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:bistec",
+      "portions": 4.0
+    },
+    {
+      "id": 113,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 114,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 2.0
+    },
+    {
+      "id": 115,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 116,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 117,
+      "dayIndex": 3,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 118,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:plátano",
+      "portions": 2.0
+    },
+    {
+      "id": 119,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 120,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 121,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 122,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 123,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 124,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:cacahuates",
+      "portions": 1.0
+    },
+    {
+      "id": 125,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 126,
+      "dayIndex": 3,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 127,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 128,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:jícama",
+      "portions": 1.0
+    },
+    {
+      "id": 129,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:galleta maría",
+      "portions": 3.0
+    },
+    {
+      "id": 130,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:huevo",
+      "portions": 2.0
+    },
+    {
+      "id": 131,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 132,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 133,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 134,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 135,
+      "dayIndex": 3,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 136,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:fresa congelada",
+      "portions": 1.0
+    },
+    {
+      "id": 137,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 138,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:avena",
+      "portions": 0.5
+    },
+    {
+      "id": 139,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 140,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 141,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 142,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:leche de almendras",
+      "portions": 1.0
+    },
+    {
+      "id": 143,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 144,
+      "dayIndex": 4,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 145,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 146,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:pepino con cáscara",
+      "portions": 2.0
+    },
+    {
+      "id": 147,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:pan integral",
+      "portions": 2.0
+    },
+    {
+      "id": 148,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:jamón",
+      "portions": 2.0
+    },
+    {
+      "id": 149,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 150,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 151,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 152,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 153,
+      "dayIndex": 4,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 154,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 155,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:brócoli cocido",
+      "portions": 2.0
+    },
+    {
+      "id": 156,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tortilla de maíz",
+      "portions": 1.5
+    },
+    {
+      "id": 157,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:medallón de salmón",
+      "portions": 4.0
+    },
+    {
+      "id": 158,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 159,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 2.0
+    },
+    {
+      "id": 160,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 161,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 162,
+      "dayIndex": 4,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 163,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:plátano",
+      "portions": 2.0
+    },
+    {
+      "id": 164,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 165,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 166,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 167,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 168,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 169,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:cacahuates",
+      "portions": 1.0
+    },
+    {
+      "id": 170,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 171,
+      "dayIndex": 4,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 172,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 173,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 1.0
+    },
+    {
+      "id": 174,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:pan integral",
+      "portions": 3.0
+    },
+    {
+      "id": 175,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:jamón",
+      "portions": 2.0
+    },
+    {
+      "id": 176,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 177,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 178,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 179,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 180,
+      "dayIndex": 4,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 181,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:fresa congelada",
+      "portions": 1.0
+    },
+    {
+      "id": 182,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 183,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:avena",
+      "portions": 0.5
+    },
+    {
+      "id": 184,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 185,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 186,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 187,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:leche de almendras",
+      "portions": 1.0
+    },
+    {
+      "id": 188,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 189,
+      "dayIndex": 5,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 190,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 191,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:jícama",
+      "portions": 2.0
+    },
+    {
+      "id": 192,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:tostada horneada",
+      "portions": 2.0
+    },
+    {
+      "id": 193,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:huevo",
+      "portions": 2.0
+    },
+    {
+      "id": 194,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 195,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 196,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 197,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 198,
+      "dayIndex": 5,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 199,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 200,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:jícama",
+      "portions": 2.0
+    },
+    {
+      "id": 201,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:pan integral",
+      "portions": 1.5
+    },
+    {
+      "id": 202,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:milanesa de pollo",
+      "portions": 4.0
+    },
+    {
+      "id": 203,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 204,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 2.0
+    },
+    {
+      "id": 205,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 206,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aceite",
+      "portions": 1.0
+    },
+    {
+      "id": 207,
+      "dayIndex": 5,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 208,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": "FRUTAS:manzana",
+      "portions": 2.0
+    },
+    {
+      "id": 209,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 210,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 211,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 212,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 213,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 214,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": "ACEITES:cacahuates",
+      "portions": 1.0
+    },
+    {
+      "id": 215,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 216,
+      "dayIndex": 5,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 217,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 218,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": "VERDURAS:verduras congeladas",
+      "portions": 1.0
+    },
+    {
+      "id": 219,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": "CEREALES:pan integral",
+      "portions": 3.0
+    },
+    {
+      "id": 220,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": "PROTEINAS:jamón",
+      "portions": 2.0
+    },
+    {
+      "id": 221,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 1.0
+    },
+    {
+      "id": 222,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 223,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 224,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": "ACEITES_Y_GRASA:aguacate",
+      "portions": 1.0
+    },
+    {
+      "id": 225,
+      "dayIndex": 5,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 226,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 227,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 228,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 229,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 230,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 231,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 232,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 233,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 234,
+      "dayIndex": 6,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 235,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 236,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 237,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 238,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 239,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 240,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 241,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 242,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 243,
+      "dayIndex": 6,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 244,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 245,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 246,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 247,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 248,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 249,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 250,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 251,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 252,
+      "dayIndex": 6,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 253,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 254,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 255,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 256,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 257,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 258,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 259,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 260,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 261,
+      "dayIndex": 6,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 262,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 263,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 264,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 265,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 266,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 267,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 268,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 269,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 270,
+      "dayIndex": 6,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 271,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 272,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 273,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 274,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 275,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 276,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 277,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 278,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 279,
+      "dayIndex": 7,
+      "meal": "Desayuno",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 280,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 281,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 282,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 283,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 284,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 285,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 286,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 287,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 288,
+      "dayIndex": 7,
+      "meal": "Almuerzo",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 289,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 290,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 291,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 292,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 293,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 294,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 295,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 296,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 297,
+      "dayIndex": 7,
+      "meal": "Comida",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 298,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 299,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 300,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 301,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 302,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 303,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 304,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 305,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 306,
+      "dayIndex": 7,
+      "meal": "Colación",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 307,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "FRUTAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 308,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "VERDURAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 309,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "CEREALES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 310,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "PROTEINAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 311,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "LACTEOS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 312,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "LEGUMINOSAS",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 313,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "ACEITES",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 314,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "ACEITES_Y_GRASA",
+      "foodItemId": null,
+      "portions": 0.0
+    },
+    {
+      "id": 315,
+      "dayIndex": 7,
+      "meal": "Cena",
+      "groupId": "AZUCARES",
+      "foodItemId": null,
+      "portions": 0.0
+    }
+  ]
+}
