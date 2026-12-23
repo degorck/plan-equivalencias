@@ -45,6 +45,19 @@ class SettingsRepository(private val context: Context) {
         }
     }
 
+    /**
+     * Replaces both plan settings in a single edit (used by backup restore).
+     * [disabledTemplateGroups] holds encoded keys from [templateGroupKey].
+     * An empty [includedDays] is stored as a present empty set, which reads back
+     * as "no days included" rather than falling back to [DEFAULT_INCLUDED_DAYS].
+     */
+    suspend fun replacePlanSettings(includedDays: Set<Int>, disabledTemplateGroups: Set<String>) {
+        context.dataStore.edit { prefs ->
+            prefs[includedDaysKey] = includedDays.map { it.toString() }.toSet()
+            prefs[disabledTemplateGroupsKey] = disabledTemplateGroups
+        }
+    }
+
     suspend fun setTemplateGroupDisabled(meal: String, groupId: String, disabled: Boolean) {
         context.dataStore.edit { prefs ->
             val current = prefs[disabledTemplateGroupsKey]?.toMutableSet() ?: mutableSetOf()

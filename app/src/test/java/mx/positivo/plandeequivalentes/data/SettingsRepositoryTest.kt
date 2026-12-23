@@ -62,4 +62,31 @@ class SettingsRepositoryTest {
         repo.setTemplateGroupDisabled("Comida", "VERDURAS", false)
         assertEquals(emptySet<String>(), repo.disabledTemplateGroups.first())
     }
+
+    @Test
+    fun replacePlanSettingsReplacesBothTogether() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val repo = SettingsRepository(context)
+
+        repo.replacePlanSettings(
+            includedDays = setOf(1, 3, 5),
+            disabledTemplateGroups = setOf(SettingsRepository.templateGroupKey("Comida", "CEREALES")),
+        )
+        assertEquals(setOf(1, 3, 5), repo.includedDays.first())
+        assertEquals(
+            setOf(SettingsRepository.templateGroupKey("Comida", "CEREALES")),
+            repo.disabledTemplateGroups.first(),
+        )
+
+        // An empty included-days set is a present key: it must read back empty,
+        // not fall back to the all-days default.
+        repo.replacePlanSettings(includedDays = emptySet(), disabledTemplateGroups = emptySet())
+        assertEquals(emptySet<Int>(), repo.includedDays.first())
+        assertEquals(emptySet<String>(), repo.disabledTemplateGroups.first())
+
+        // cleanup so other tests sharing the DataStore start from the default
+        repo.replacePlanSettings(SettingsRepository.DEFAULT_INCLUDED_DAYS, emptySet())
+        assertEquals(SettingsRepository.DEFAULT_INCLUDED_DAYS, repo.includedDays.first())
+        assertEquals(emptySet<String>(), repo.disabledTemplateGroups.first())
+    }
 }

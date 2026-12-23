@@ -47,6 +47,7 @@ interface CatalogDao {
     fun observeItemsByGroup(groupId: String): Flow<List<FoodItemEntity>>
     @Query("SELECT * FROM food_item WHERE groupId = :groupId AND active = 1 ORDER BY name")
     suspend fun getItemsByGroup(groupId: String): List<FoodItemEntity>
+    @Query("SELECT * FROM food_item") suspend fun getAllItems(): List<FoodItemEntity>
 }
 
 @Dao
@@ -58,6 +59,19 @@ interface PlanDao {
     @Query("SELECT COUNT(*) FROM meal_slot WHERE dayIndex = :dayIndex") suspend fun slotCountForDay(dayIndex: Int): Int
     @Query("SELECT MAX(id) FROM meal_slot") suspend fun maxSlotId(): Int?
     @Query("DELETE FROM meal_slot") suspend fun clearSlots()
+
+    @Query("SELECT * FROM meal_slot ORDER BY dayIndex, id")
+    suspend fun getAllSlots(): List<MealSlotEntity>
+
+    @Query("SELECT * FROM slot_food_allocation ORDER BY slotId, id")
+    suspend fun getAllAllocations(): List<SlotFoodAllocationEntity>
+
+    @Query("DELETE FROM slot_food_allocation") suspend fun deleteAllAllocations()
+
+    // Restore writes materialized per-slot portions; allocations are authoritative, so the
+    // legacy single-food column is cleared instead of risking a stale fallback quantity.
+    @Query("UPDATE meal_slot SET portions = :portions, foodItemId = NULL WHERE id = :slotId")
+    suspend fun updateSlotPortionsForRestore(slotId: Int, portions: Double)
 
     @Query(
         """

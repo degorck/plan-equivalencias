@@ -45,7 +45,7 @@ class MainActivity : ComponentActivity() {
         val app = application as PlanApp
         setContent {
             PlanDeEquivalentesTheme {
-                val vm: MainViewModel = viewModel(factory = MainViewModelFactory(app.repository, app.settings, app.seedImporter))
+                val vm: MainViewModel = viewModel(factory = MainViewModelFactory(app.repository, app.settings, app.seedImporter, app.backupRepository))
                 val slots by vm.slots.collectAsStateWithLifecycle()
                 val personas by vm.personas.collectAsStateWithLifecycle()
                 val checks by vm.checks.collectAsStateWithLifecycle()
@@ -138,7 +138,21 @@ private fun AppScaffold(
             composable(Dest.Shopping.route) {
                 ShoppingScreen(slots = slots, allocations = allocations, disabledTemplateGroups = disabledTemplateGroups, personas = personas, includedDays = includedDays, checks = checks, onPersonasChange = vm::setPersonas, onToggle = vm::setChecked)
             }
-            composable(Dest.About.route) { AboutScreen() }
+            composable(Dest.About.route) {
+                val backupBusy by vm.backupBusy.collectAsStateWithLifecycle()
+                val backupMessage by vm.backupMessage.collectAsStateWithLifecycle()
+                val pendingRestore by vm.pendingRestore.collectAsStateWithLifecycle()
+                AboutScreen(
+                    backupBusy = backupBusy,
+                    backupMessage = backupMessage,
+                    pendingRestore = pendingRestore,
+                    onExportBackup = vm::exportBackup,
+                    onPrepareRestore = vm::prepareRestore,
+                    onConfirmRestore = vm::confirmRestore,
+                    onCancelRestore = vm::cancelRestore,
+                    onClearBackupMessage = vm::clearBackupMessage,
+                )
+            }
         }
     }
 }

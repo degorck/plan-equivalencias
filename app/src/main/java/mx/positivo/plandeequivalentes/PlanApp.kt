@@ -1,6 +1,7 @@
 package mx.positivo.plandeequivalentes
 
 import android.app.Application
+import mx.positivo.plandeequivalentes.data.PlanBackupRepository
 import mx.positivo.plandeequivalentes.data.PlanRepository
 import mx.positivo.plandeequivalentes.data.SeedImporter
 import mx.positivo.plandeequivalentes.data.SettingsRepository
@@ -15,6 +16,8 @@ class PlanApp : Application() {
         private set
     lateinit var seedImporter: SeedImporter
         private set
+    lateinit var backupRepository: PlanBackupRepository
+        private set
 
     override fun onCreate() {
         super.onCreate()
@@ -22,5 +25,6 @@ class PlanApp : Application() {
         repository = PlanRepository(database)
         settings = SettingsRepository(this)
         seedImporter = SeedImporter(this, database, settings)
+        backupRepository = PlanBackupRepository(this, database, settings, seedImporter)
     }
 }
