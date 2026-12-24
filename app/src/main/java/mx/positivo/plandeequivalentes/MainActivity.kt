@@ -9,6 +9,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Visibility
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -34,6 +35,7 @@ import mx.positivo.plandeequivalentes.ui.AboutScreen
 import mx.positivo.plandeequivalentes.ui.DayScreen
 import mx.positivo.plandeequivalentes.ui.MainViewModel
 import mx.positivo.plandeequivalentes.ui.MainViewModelFactory
+import mx.positivo.plandeequivalentes.ui.PlanViewScreen
 import mx.positivo.plandeequivalentes.ui.ShoppingScreen
 import mx.positivo.plandeequivalentes.ui.WeekScreen
 import mx.positivo.plandeequivalentes.ui.theme.PlanDeEquivalentesTheme
@@ -61,6 +63,7 @@ class MainActivity : ComponentActivity() {
 
 private sealed class Dest(val route: String) {
     data object Week : Dest("week")
+    data object PlanView : Dest("plan-view")
     data object Day : Dest("day/{dayIndex}") { fun route(day: Int) = "day/$day" }
     data object Template : Dest("template")
     data object Shopping : Dest("shopping")
@@ -90,6 +93,12 @@ private fun AppScaffold(
                     label = { Text(stringResource(R.string.nav_week)) }
                 )
                 NavigationBarItem(
+                    selected = current == Dest.PlanView.route,
+                    onClick = { nav.navigate(Dest.PlanView.route) { popUpTo(Dest.Week.route) { inclusive = false }; launchSingleTop = true } },
+                    icon = { Icon(Icons.Filled.Visibility, contentDescription = null) },
+                    label = { Text(stringResource(R.string.nav_plan_view)) }
+                )
+                NavigationBarItem(
                     selected = current == Dest.Shopping.route,
                     onClick = { nav.navigate(Dest.Shopping.route) { popUpTo(Dest.Week.route) { inclusive = false }; launchSingleTop = true } },
                     icon = { Icon(Icons.AutoMirrored.Filled.List, contentDescription = null) },
@@ -112,6 +121,14 @@ private fun AppScaffold(
                     onDayClick = { nav.navigate(Dest.Day.route(it)) },
                     onDayIncludedChange = vm::setDayIncluded,
                     onEditTemplate = { nav.navigate(Dest.Template.route) },
+                )
+            }
+            composable(Dest.PlanView.route) {
+                PlanViewScreen(
+                    slots = slots,
+                    allocations = allocations,
+                    disabledTemplateGroups = disabledTemplateGroups,
+                    includedDays = includedDays,
                 )
             }
             composable(Dest.Day.route, arguments = listOf(navArgument("dayIndex") { type = NavType.IntType })) { entry ->
