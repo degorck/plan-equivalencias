@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "mx.positivo.plandeequivalentes"
+    namespace = "mx.positivo.equimenu"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "mx.positivo.plandeequivalentes"
+        applicationId = "mx.positivo.equimenu"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

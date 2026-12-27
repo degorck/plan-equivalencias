@@ -1,4 +1,4 @@
-# Plan de Equivalentes (working name)
+# EquiMenu
 
 ## Summary
 A personal, offline Android app to follow a Mexican meal plan based on the **Sistema Mexicano de Alimentos Equivalentes (SMAE / IMSS)**. The app turns the existing `PlanAlimenticio Maggie.xlsx` workbook into a usable mobile experience: view the weekly plan, see macro totals, and generate a shopping list.

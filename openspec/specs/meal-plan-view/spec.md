@@ -87,6 +87,17 @@ The system SHALL display an About notice stating the plan is based on the Sistem
 - **WHEN** the user opens the About/info section
 - **THEN** the system shows the SMAE/IMSS basis and the non-official, not-a-substitute-for-professional-guidance notice
 
+### Requirement: Application name is EquiMenu
+The system SHALL present the application under the name EquiMenu: the launcher label and the application-name heading shown in the About screen SHALL read EquiMenu, and neither SHALL show the former name Plan de Equivalentes.
+
+#### Scenario: About screen shows the EquiMenu name
+- **WHEN** the user opens the About screen
+- **THEN** the application name shown is EquiMenu and the former name Plan de Equivalentes is not shown
+
+#### Scenario: Launcher shows the EquiMenu name
+- **WHEN** the user looks at the installed application in the launcher or system settings
+- **THEN** its name is EquiMenu and not Plan de Equivalentes
+
 ### Requirement: Per-day include-in-plan toggle
 The system SHALL let the user mark each day as included in or excluded from the plan via a per-day control, persist the choice locally, and reflect it in the week view. All days SHALL be included by default.
 
