@@ -3,7 +3,6 @@ package mx.positivo.plandeequivalentes.ui
 import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -11,9 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.Checkbox
@@ -59,7 +56,6 @@ fun ShoppingScreen(
     val context = LocalContext.current
     var selectedDays by rememberSaveable { mutableStateOf(includedDays.toList()) }
     var initialized by rememberSaveable { mutableStateOf(false) }
-    val dayCarouselState = rememberLazyListState()
     LaunchedEffect(includedDays) {
         if (!initialized) {
             selectedDays = includedDays.toList()
@@ -67,14 +63,15 @@ fun ShoppingScreen(
         }
     }
     val selectedSet = selectedDays.toSet()
+    val effectiveSelectedDays = selectedSet intersect includedDays
     val disabledGroups = remember(disabledTemplateGroups) {
         disabledTemplateGroups.mapNotNull { key ->
             val parts = key.split("|")
             if (parts.size == 2) parts[0] to parts[1] else null
         }.toSet()
     }
-    val items = remember(slots, allocations, disabledGroups, selectedSet, personas) {
-        aggregateShopping(slots, allocations, disabledGroups, selectedSet, personas)
+    val items = remember(slots, allocations, disabledGroups, effectiveSelectedDays, personas) {
+        aggregateShopping(slots, allocations, disabledGroups, effectiveSelectedDays, personas)
     }
 
     fun shareText(): String = buildString {
@@ -97,21 +94,14 @@ fun ShoppingScreen(
         LazyColumn(modifier = Modifier.fillMaxSize().padding(padding).padding(16.dp)) {
             item {
                 Text(stringResource(R.string.select_days), style = MaterialTheme.typography.labelLarge)
-                LazyRow(
-                    state = dayCarouselState,
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(6.dp),
-                    contentPadding = PaddingValues(end = 4.dp),
-                ) {
-                    items((1..7).toList(), key = { it }) { d ->
-                        val selected = d in selectedSet
-                        FilterChip(
-                            selected = selected,
-                            onClick = { selectedDays = if (selected) selectedDays - d else (selectedDays + d).sorted() },
-                            label = { Text(dayShort(d)) }
-                        )
-                    }
-                }
+                WeekDaySelector(
+                    selectedDays = effectiveSelectedDays,
+                    onDayClick = { d ->
+                        selectedDays = if (d in selectedSet) selectedDays - d else (selectedDays + d).sorted()
+                    },
+                    enabledDays = includedDays,
+                    chipTestTag = { "shopping_day_$it" },
+                )
                 Spacer(Modifier.height(8.dp))
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("${stringResource(R.string.personas)}: ", fontWeight = FontWeight.SemiBold)
@@ -134,16 +124,4 @@ fun ShoppingScreen(
             }
         }
     }
-}
-
-@Composable
-private fun dayShort(day: Int): String = when (day) {
-    1 -> "L"
-    2 -> "M"
-    3 -> "Mi"
-    4 -> "J"
-    5 -> "V"
-    6 -> "S"
-    7 -> "D"
-    else -> day.toString()
 }

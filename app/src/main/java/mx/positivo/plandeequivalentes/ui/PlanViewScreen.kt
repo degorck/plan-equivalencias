@@ -1,6 +1,5 @@
 package mx.positivo.plandeequivalentes.ui
 
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -11,11 +10,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
@@ -37,7 +34,6 @@ import androidx.compose.ui.unit.dp
 import mx.positivo.plandeequivalentes.R
 import mx.positivo.plandeequivalentes.data.db.AllocationWithFood
 import mx.positivo.plandeequivalentes.data.db.SlotWithFood
-import mx.positivo.plandeequivalentes.domain.MAX_DAY
 import mx.positivo.plandeequivalentes.domain.MIN_DAY
 import mx.positivo.plandeequivalentes.domain.SlotCalc
 import mx.positivo.plandeequivalentes.domain.AllocationCalc
@@ -84,20 +80,12 @@ fun PlanViewScreen(
             modifier = Modifier.fillMaxSize().padding(padding).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                (MIN_DAY..MAX_DAY).forEach { dayIndex ->
-                    FilterChip(
-                        selected = effectiveDay == dayIndex,
-                        enabled = dayIndex in includedDays,
-                        onClick = { selectedDay = dayIndex },
-                        label = { Text(dayName(dayIndex)) },
-                        modifier = Modifier.testTag("plan_view_day_$dayIndex"),
-                    )
-                }
-            }
+            WeekDaySelector(
+                selectedDays = setOfNotNull(effectiveDay),
+                onDayClick = { selectedDay = it },
+                enabledDays = includedDays,
+                chipTestTag = { "plan_view_day_$it" },
+            )
             if (effectiveDay == null) {
                 Text(
                     stringResource(R.string.plan_view_no_included_days),

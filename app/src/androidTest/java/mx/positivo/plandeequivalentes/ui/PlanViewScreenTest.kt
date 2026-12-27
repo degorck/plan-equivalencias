@@ -162,6 +162,28 @@ class PlanViewScreenTest {
     }
 
     @Test
+    fun shortDayLabelsShownInsteadOfFullNames() {
+        setPlanView(
+            slots = listOf(
+                slot(id = 1, meal = "Desayuno", groupId = "FRUTAS", groupName = "Frutas", portions = 1.0, kcal = 60.0),
+            ),
+            allocations = listOf(
+                alloc(id = 1, slotId = 1, foodId = "manzana", name = "Manzana", portionAmount = 1.0, unit = "pieza", portions = 1.0),
+            ),
+        )
+
+        // The selector uses the short labels from the shopping list, in Monday-to-Sunday order.
+        listOf("L", "M", "Mi", "J", "V", "S", "D").forEachIndexed { index, short ->
+            composeRule.onNodeWithTag("plan_view_day_${index + 1}").assertExists()
+            composeRule.onNodeWithText(short).assertIsDisplayed()
+        }
+        // ... and shows none of the full day names.
+        listOf("Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo").forEach { fullName ->
+            composeRule.onNodeWithText(fullName).assertDoesNotExist()
+        }
+    }
+
+    @Test
     fun emptyDayShowsMessageWithoutMealsOrTotals() {
         setPlanView(
             slots = listOf(

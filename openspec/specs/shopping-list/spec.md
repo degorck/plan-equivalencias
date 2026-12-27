@@ -7,7 +7,7 @@ Produce a practical shopping list from the weekly plan by aggregating ingredient
 ## Requirements
 
 ### Requirement: Aggregate ingredients across selected days
-The system SHALL generate a shopping list that aggregates quantities of the same ingredient (same food item and unit) across the days the user selects. The shopping list day selection SHALL default to the days currently marked as included in the plan. The days SHALL be presented in a horizontally scrollable carousel so that Sunday remains reachable when all day chips do not fit on screen. The system SHALL show only ingredients whose aggregated quantity to buy is greater than 0.
+The system SHALL generate a shopping list that aggregates quantities of the same ingredient (same food item and unit) across the days the user selects among those included in the plan. The shopping list day selection SHALL default to the days currently marked as included in the plan. Days marked as not included in the plan SHALL be shown disabled and dimmed in the carousel, SHALL NOT be selectable, and SHALL NOT contribute to the aggregated list even if the shopping selection still contains them. The days SHALL be presented in a horizontally scrollable carousel so that Sunday remains reachable when all day chips do not fit on screen. The days SHALL be labelled with the short labels L, M, Mi, J, V, S, D in Monday-to-Sunday order, in the same day-chip carousel presentation used by the plan view. The system SHALL show only ingredients whose aggregated quantity to buy is greater than 0.
 
 #### Scenario: Same ingredient across days is summed
 - **WHEN** the user generates a shopping list for days that contain the same food item with the same unit
@@ -18,16 +18,32 @@ The system SHALL generate a shopping list that aggregates quantities of the same
 - **THEN** the day selection defaults to those included days (all seven days when none have been changed from the default)
 
 #### Scenario: User controls which days are included
-- **WHEN** the user selects or deselects days for the shopping list
-- **THEN** the system includes only the selected days in the aggregated list regardless of the plan inclusion toggle
+- **WHEN** the user selects or deselects included days for the shopping list
+- **THEN** the system includes only the selected included days in the aggregated list, and a day marked as not included in the plan cannot be added to the list by toggling it
 
 #### Scenario: Sunday reachable in day carousel
 - **WHEN** the user opens the shopping list on a screen where not all seven day chips fit at once
-- **THEN** the system presents the days in a horizontally scrollable carousel and Sunday can be scrolled into view and selected or deselected like any other day, without clipping it off-screen
+- **THEN** the system presents the days in a horizontally scrollable carousel and Sunday can be scrolled into view and selected or deselected like any other included day, without clipping it off-screen
 
 #### Scenario: Zero-quantity ingredient is hidden
 - **WHEN** an ingredient's aggregated quantity to buy is 0 for the selected days and personas
 - **THEN** the system does not show that ingredient in the shopping list
+
+#### Scenario: Short day labels are shown in the carousel
+- **WHEN** the user opens the shopping list
+- **THEN** the day carousel shows the chips L, M, Mi, J, V, S, D in Monday-to-Sunday order, with the same short labels and carousel presentation as the day selector in the plan view
+
+#### Scenario: Excluded day chip is blocked and dimmed
+- **WHEN** the user opens the shopping list and Tuesday is marked as not included in the plan
+- **THEN** Tuesday's chip is shown disabled and dimmed, is not selected, and activating it does not add Tuesday to the shopping selection
+
+#### Scenario: Excluded day does not contribute to the list
+- **WHEN** the shopping selection still contains a day that is marked as not included in the plan
+- **THEN** the aggregated list contains only ingredients from selected included days, and that excluded day's ingredients are absent from the list
+
+#### Scenario: No included days blocks every chip
+- **WHEN** the user opens the shopping list with every day marked as not included in the plan
+- **THEN** every day chip is disabled, no day is effectively selected, and the list shows no ingredients
 
 ### Requirement: Scale shopping list by personas
 The system SHALL scale aggregated ingredient quantities by a `personas` multiplier (default 2) that the user can set.
